@@ -1,0 +1,4 @@
+interface:
+  display_name: "经历拆解与交互式面经手册"
+  short_description: "还原遗忘/参考经历的商业闭环，去虚留实定稿并生成可交互HTML面试手册"
+  default_prompt: "Use $exp-interview-dossier to unpack this internship or project experience, align it cleanly with my resume, and build an interactive HTML interview prep dossier."
